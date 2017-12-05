@@ -19,6 +19,8 @@ https://github.com/daemon3000/InputManager
 - Input Adapter Addon, Joystick Mapping, Input Events
 This addon allows you to bind script methods to various input events(e.g. when the user presses a button or key) through the inspector.
 
+Plugins - https://unity3d.com/learn/tutorials/topics/scripting/writing-plugins
+
 Make dll's with asset store in mind, as a how to use Unity mentioned in EditorVR video.
 http://angryant.com/2011/02/02/assembling-and-assimilating/
 https://github.com/unity3d-jp/CppScript
